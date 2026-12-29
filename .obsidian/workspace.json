@@ -14,8 +14,8 @@
               "type": "markdown",
               "state": {
                 "file": "Documents/数据.md",
-                "mode": "source",
-                "source": false,
+                "mode": "preview",
+                "source": true,
                 "backlinks": null,
                 "propertiesDisplay": null,
                 "inlineTitle": null
@@ -195,22 +195,22 @@
   "active": "83f945fd4ba3c4b7",
   "lastOpenFiles": [
     "模型部分.md",
-    "Documents/资料.md",
-    "Documents/数据.md",
-    "Documents",
-    "旋转编码.md",
-    "README.md",
     "准备工作.md",
+    "Documents/数据.md",
+    "Documents/资料.md",
     "images/with_modelscope.png",
+    "images/Embedding.png",
+    "images/token_embedding_lookup_table_t_2026-12-29T14-18-58_486bb27c_2.png",
+    "token_embedding_lookup_table_t_2026-12-29T14-18-58_486bb27c_2.png",
     "images/with_huggingface.png",
     "images/sft_loss.jpg",
     "images/rope_ppl.png",
     "images/rl-structure.jpg",
     "images/pretrain_loss.jpg",
     "images/ppo_loss.jpg",
-    "images/minimind-3.gif",
-    "images/logo2.png",
-    "images/logo.png",
+    "Documents",
+    "旋转编码.md",
+    "README.md",
     "images"
   ]
 }
